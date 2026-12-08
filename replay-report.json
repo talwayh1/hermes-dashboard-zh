@@ -6,10 +6,11 @@
     "zh_keys": 919
   },
   "steps": [],
-  "upstream_en_keys": 784,
+  "upstream_en_keys": 785,
   "pack_zh_keys": 919,
-  "upstream_new_keys": 27,
+  "upstream_new_keys": 28,
   "upstream_new_sample": [
+    "app.dashboardDeprecatedBanner",
     "app.dashboardMovingBody",
     "app.dashboardMovingLater",
     "app.dashboardMovingMachineDetail",
@@ -23,8 +24,7 @@
     "app.dashboardMovingNotice",
     "app.dashboardMovingOpen",
     "app.dashboardMovingSettingsDetail",
-    "app.dashboardMovingSettingsTitle",
-    "app.dashboardMovingTitle"
+    "app.dashboardMovingSettingsTitle"
   ],
   "stale_keys": 10,
   "stale_sample": [
